@@ -2,17 +2,21 @@
 
 <div align="center">
 
-<img src="C:\Users\HP\Downloads\Telegram Desktop\Profile.JPG" width="100%" alt="Dana Shaynan"/>
+<img width="1280" height="320" alt="Profile" src="https://github.com/user-attachments/assets/f292fe54-ce25-4db6-8d44-621eddf2ecab" />
 
 <br>
 
-# 👋 Hi, I'm Dana Shaynan
+# 👋 Hi, I'm Dana Shaynan Aldossry
 
-### 💻 Computer Science Student | AI & Computer Vision Enthusiast
+### 💻 Computer Science Student | Software Development | Problem Solver | Technology Enthusiast
 
-<p>
+<p align="center">
   <a href="https://github.com/DanaShaynan">
-    <img src="https://img.shields.io/badge/GitHub-DanaShaynan-181717?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/dana-aldossry-953967315/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
   </a>
 </p>
 
@@ -23,7 +27,7 @@
 ## 🌷 About Me
 
 Hi! I'm **Dana**, a Computer Science student passionate about
-**Artificial Intelligence, Computer Vision, and Software Development**.
+**Artificial Intelligence, Computer Vision, User Interface, and Software Development**.
 
 I enjoy building practical projects that combine technology,
 AI, and real-world solutions.
@@ -38,11 +42,14 @@ AI, and real-world solutions.
 
 ## 🚀 What I'm Working On
 
-- 🤖 AI & Machine Learning projects
-- 👁️ Computer Vision applications
-- 🚗 Intelligent Driver Monitoring Systems
-- 📱 Software & Mobile Applications
-- 🧠 Exploring Deep Learning and Edge AI
+- 🤖 **AI & Machine Learning Projects**
+- 👁️ **Computer Vision Applications**
+- 🚗 **Intelligent Driver Monitoring Systems**
+- 📱 **Software & Mobile Applications**
+- 🌐 **Web Development**
+- 🎨 **User Interface (UI) Design**
+- 🗄️ **Database Design & Management**
+- 🧠 **Deep Learning & Edge AI**
 
 ---
 
@@ -51,34 +58,7 @@ AI, and real-world solutions.
 ### 💻 Programming Languages
 
 <p align="center">
-
-<img src="https://skillicons.dev/icons?i=python,cpp,java,js,sql" />
-
-</p>
-
-### 🌐 Development
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=react,nodejs,html,css,git,github,vscode" />
-
-</p>
-
-### 🤖 AI & Computer Vision
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=python,opencv,tensorflow" />
-
+  <img src="https://skillicons.dev/icons?i=python,cpp,java,mysql,html,js,php,css" />
 </p>
 
 ---
-
-## 🧠 Areas of Interest
-
-```text
-Artificial Intelligence    ████████████████████ 100%
-Computer Vision             ██████████████████░░  90%
-Machine Learning            █████████████████░░░  85%
-Software Development        ████████████████░░░░  80%
-Web Development             ███████████████░░░░░  75%
